@@ -2,12 +2,11 @@
   <img src="./assets/banner.svg" alt="Yusuf Alkhatib — Software Engineering Graduate | MSc AI Student | Full-Stack Developer" width="100%" />
 </div>
 
-## Hi, I'm Yusuf Alkhatib — Software Engineering Graduate | MSc AI Student | Full-Stack Developer
+## Hi, I'm Yusuf Alkhatib — a Software Engineer focused on developing modern applications and intelligent software solutions.
 
-Building practical software across Full-Stack Web Development, Business Applications, Interactive Dashboards, PWAs, and AI Integration.
+### About
 
-- **MSc in Artificial Intelligence** — Üsküdar University (In Progress)
-- **BSc in Software Engineering** — Üsküdar University (2025)
+I work across full-stack development, business applications, and AI integration, with an interest in building software that is both technically solid and genuinely useful. I value clean code, thoughtful architecture, continuous improvement, and solving problems through technology.
 
 ---
 
@@ -16,15 +15,6 @@ Building practical software across Full-Stack Web Development, Business Applicat
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind,vite,nodejs,express,postgres,prisma,mongodb,git,vitest&theme=dark" alt="TypeScript, JavaScript, React, HTML5, CSS3, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, Prisma, MongoDB, Git, Vitest" height="38" />
 </p>
-
----
-
-### Selected Projects
-
-- **[DriveOS](https://github.com/YUSUFALKHATIB123/DriveOS)** — Offline-first iOS automotive dashboard PWA built with React 19, TypeScript, and clean architecture. · [Live Demo](https://drive-os-rho.vercel.app)
-- **[bursa-hilal-system](https://github.com/YUSUFALKHATIB123/bursa-hilal-system)** — Factory and business management dashboard covering orders, inventory, employees, finance, and role-based access control.
-- **[bursa-hilal](https://github.com/YUSUFALKHATIB123/bursa-hilal)** — Official textile website for Bursa Hilal built with React, JavaScript, and Tailwind CSS.
-- **[Barbar-Luxe-Cuts](https://github.com/YUSUFALKHATIB123/Barbar-Luxe-Cuts)** — Cross-platform web and mobile application built with TypeScript, React, and Capacitor, configured for Gemini API integration.
 
 ---
 
